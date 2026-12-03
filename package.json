@@ -1,1 +1,0 @@
-{"name":"speed-nexus-v2","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.mjs","build":"npm test"}}
